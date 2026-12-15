@@ -20,7 +20,7 @@ Add file → Upload files，把 mods 資料夾整個拖進去即可。
     紅色「⚠ MOD N 個失敗」→ 一直留著，點它會列出每個 MOD 的狀態與原因
 Console（F12）輸入 ROMODS.state 或 ROMODS.status 可查看詳細。
 
-══ 內建兩個 MOD ══
+══ 內建1個 MOD ══
 - 附魔師（ench-mod.js）：廣場鐵匠旁 NPC，給紅色武器加第 7 條技能加成（花 200 Kafra 點數，可重骰；數值比照關卡技能卡）。
 
 ══ 增減 MOD ══
